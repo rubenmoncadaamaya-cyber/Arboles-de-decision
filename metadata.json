@@ -1,0 +1,6 @@
+{
+  "name": "ÁrbolStudio XAI",
+  "description": "Plataforma interactiva de ciencia de datos para el modelado, poda, evaluación (70/30) y estrategia comercial basada en Árboles de Decisión explicables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
